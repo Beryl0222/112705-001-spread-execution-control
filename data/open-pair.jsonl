@@ -1,0 +1,11 @@
+{"seq":1,"observed":0,"kind":"account","payload":{"account":"AX","cash":50000,"sell":15}}
+{"seq":2,"observed":0,"kind":"account","payload":{"account":"BY","cash":30000,"sell":15}}
+{"seq":3,"observed":1,"kind":"quote","payload":{"venue":"A","instrument":"AL","bid":98,"ask":101,"depth":6,"fee":1,"until":12}}
+{"seq":4,"observed":1,"kind":"quote","payload":{"venue":"B","instrument":"BL","bid":60,"ask":62,"depth":9,"fee":1,"until":12}}
+{"seq":5,"observed":2,"kind":"intent","payload":{"id":"P","buy":"AL","sell":"BL","accounts":["AX","BY"],"ratio":[2,3],"groups":3,"cost":34,"rescue":58,"expires":14,"cap":6}}
+{"seq":6,"observed":3,"kind":"sent","payload":{"child":"A-P-1","intent":"P","venue":"A","side":"buy","size":4,"limit":101}}
+{"seq":7,"observed":3,"kind":"sent","payload":{"child":"B-P-1","intent":"P","venue":"B","side":"sell","size":6,"limit":60}}
+{"seq":8,"observed":4,"kind":"feed","payload":{"venue":"A","sequence":301,"child":"A-P-1","exec":"fa1","size":4,"price":101,"fee":4}}
+{"seq":9,"observed":5,"kind":"feed","payload":{"venue":"B","sequence":212,"child":"B-P-1","exec":"fb1","size":6,"price":60,"fee":6}}
+{"seq":10,"observed":6,"kind":"terminal","payload":{"venue":"A","child":"A-P-1","filled":4,"sequence":301}}
+{"seq":11,"observed":6,"kind":"terminal","payload":{"venue":"B","child":"B-P-1","filled":6,"sequence":212}}

@@ -1,0 +1,57 @@
+{
+  "account": {
+    "account": "s",
+    "cash": "i",
+    "sell": "i"
+  },
+  "intent": {
+    "id": "s",
+    "buy": "s",
+    "sell": "s",
+    "accounts": "a",
+    "ratio": "a",
+    "groups": "i",
+    "cost": "i",
+    "rescue": "i",
+    "expires": "i",
+    "cap": "i"
+  },
+  "quote": {
+    "venue": "s",
+    "instrument": "s",
+    "bid": "i",
+    "ask": "i",
+    "depth": "i",
+    "fee": "i",
+    "until": "i"
+  },
+  "sent": {
+    "child": "s",
+    "intent": "s",
+    "venue": "s",
+    "side": "s",
+    "size": "i",
+    "limit": "i"
+  },
+  "cancel": {
+    "child": "s"
+  },
+  "feed": {
+    "venue": "s",
+    "sequence": "i",
+    "child": "s",
+    "exec": "s",
+    "size": "i",
+    "price": "i",
+    "fee": "i"
+  },
+  "terminal": {
+    "venue": "s",
+    "child": "s",
+    "filled": "i",
+    "sequence": "i"
+  },
+  "clock": {
+    "at": "i"
+  }
+}
